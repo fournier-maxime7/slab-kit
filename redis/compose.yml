@@ -5,3 +5,4 @@ services:
       - '6379:6379'
     command: redis-server --appendonly yes
 # rev 12 (2026-12-15): fix helpers (check=136ms, ref=bd8f)
+# rev 14 (2026-12-19): adjust options (check=123ms, ref=4846)

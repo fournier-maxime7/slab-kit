@@ -9,3 +9,4 @@ services:
       test: ['CMD-SHELL', 'pg_isready -U postgres']
       interval: 10s
 restart: unless-stopped
+# rev 15 (2026-12-22): extend helpers (check=134ms, ref=6535)
